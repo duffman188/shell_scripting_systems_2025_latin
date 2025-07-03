@@ -1,7 +1,0 @@
-#!/bin/bash
-
-var1="Hello "
-var2="World!"
-
-printf "$var1 $var2"
-
