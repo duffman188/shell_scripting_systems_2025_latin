@@ -1,5 +1,19 @@
 #!/bin/bash
 
+
+var1=$1
+
+var2=$2
+
+if [[ var2 < var2 ]]; then
+echo "$var1 come before $var2"
+
+else
+
+echo "$var2 comes after $var1"
+
+fi
+
 if [[ $1 == "joe" ]]; then
     echo "the first string matches"
 else
