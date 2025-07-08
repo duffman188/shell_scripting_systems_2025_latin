@@ -1,5 +1,10 @@
 #!/bin/bash
 
+if [[ $# != 2 ]]; then
+echo "There are not enough arguments"
+exit 1
+fi
+
 
 var1=$1
 
