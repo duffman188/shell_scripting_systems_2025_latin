@@ -8,7 +8,6 @@ function mult {
   echo $(($1 * $2))
 }
 
-# Check which function to call based on the first argument
 if [[ "$1" == "add" ]]; then
   add "$2" "$3"
 elif [[ "$1" == "mult" ]]; then
