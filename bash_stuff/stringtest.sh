@@ -1,35 +1,34 @@
 #!/bin/bash
 
-if [[ $# != 2 ]]; then
-echo "There are not enough arguments"
-exit 1
+# Check for exactly 2 arguments
+if [[ $# -ne 2 ]]; then
+    echo "Must have at least two arguments!"
+    exit 1
 fi
 
+str1="$1"
+str2="$2"
 
-var1=$1
+# Check for null (empty) strings
+if [[ -z "$str1" ]]; then
+    echo "String 1 is null!"
+    exit 2
+fi
 
-var2=$2
+if [[ -z "$str2" ]]; then
+    echo "String 2 is null!"
+    exit 2
+fi
 
-if [[ var2 < var2 ]]; then
-echo "$var1 come before $var2"
-
+# Compare strings
+if [[ "$str1" == "$str2" ]]; then
+    echo "Strings are the same"
+    exit 0
+elif [[ "$str1" < "$str2" ]]; then
+    echo "String $str1 comes before $str2"
+    exit ${#str1}
 else
-
-echo "$var2 comes after $var1"
-
+    echo "String $str2 comes before $str1"
+    exit ${#str2}
 fi
-
-if [[ $1 == "joe" ]]; then
-    echo "the first string matches"
-else
-    echo "the first string doesn't match"
-fi
-
-if [[ $2 == "schmoe" ]]; then
-    echo "the second string matches"
-else
-    echo "the second string doesn't match"
-fi
-
-exit 0
 
