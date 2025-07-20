@@ -7,7 +7,7 @@ while IFS= read -r line; do
 
   if [[ "$count" -gt 0 ]]; then
     echo "$line"
-    echo "→ Number of 'the's in line: $count"
+    echo "Number of 'the's in line: $count"
     echo
   fi
 
