@@ -1,1 +1,0 @@
-Your git repo git@git.cs.du.edu:larlatin/shell_scripting_systems_2025_latin.git has been set up correctly!
