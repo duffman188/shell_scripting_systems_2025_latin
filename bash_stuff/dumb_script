@@ -1,0 +1,8 @@
+#!/bin/bash
+
+function dumb {
+echo "$0 $1 $2"
+
+}
+
+dumb hello world

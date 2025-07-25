@@ -1,6 +1,6 @@
 #!/bin/bash
 
-function echome {
+function echome() {
 echo "I'm in a function"
 }
 
