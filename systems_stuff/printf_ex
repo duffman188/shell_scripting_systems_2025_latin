@@ -1,0 +1,10 @@
+#!/bin/bash
+
+name="Beth"
+
+age=5
+
+cash=700.95
+
+printf "$name is %02d years old and has %.02f dollars\n" 5 700.95
+
