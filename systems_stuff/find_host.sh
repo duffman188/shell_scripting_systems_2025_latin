@@ -15,7 +15,7 @@ fi
 for i in {1..254}; do
     (
         ip="${subnet}.$i"
-        ping -c 1 -W 1 "$ip" &> /dev/null && echo "$ip"
+        ping -c 1 -W 1 "$ip" &> /dev/null && echo "$ip is alive!"
     ) &
 done
 
