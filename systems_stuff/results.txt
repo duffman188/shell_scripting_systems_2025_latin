@@ -1,3 +1,2 @@
-URL: http://example.com/a    Status: 200
-URL: http://example.com/b    Status: 404
-URL: http://example.com/c    Status: 503
+http://example.com/a (expected: 200, actual: 404)
+http://example.com/c (expected: 503, actual: 404)
