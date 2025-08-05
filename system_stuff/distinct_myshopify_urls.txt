@@ -1,0 +1,4 @@
+allbirds.myshopify.com
+gymshark.myshopify.com
+store-one.myshopify.com
+store-two.myshopify.com
