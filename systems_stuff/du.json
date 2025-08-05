@@ -1,0 +1,3 @@
+{"url": "http://example.com/a", "status": 200}
+{"url": "http://example.com/b", "status": 404}
+{"url": "http://example.com/c", "status": 503}
