@@ -1,0 +1,100 @@
+
+grading filename hello.sh, points 1
+checking entire repo for file hello.sh
+Found file hello.sh, but at these locations:
+    ./bash_stuff/hello.sh
+Score 1 out of 1 for file hello.sh
+grading filename hello_script.sh, points 1
+checking entire repo for file hello_script.sh
+file hello_script.sh still not found
+grading filename hello_variable.sh, points 1
+checking entire repo for file hello_variable.sh
+Found file hello_variable.sh, but at these locations:
+    ./bash_stuff/hello_variable.sh
+Score 1 out of 1 for file hello_variable.sh
+grading filename hello_multi_variable.sh, points 1
+checking entire repo for file hello_multi_variable.sh
+Found file hello_multi_variable.sh, but at these locations:
+    ./bash_stuff/hello_multi_variable.sh
+Score 1 out of 1 for file hello_multi_variable.sh
+grading filename mult.sh, points 1
+checking entire repo for file mult.sh
+Found file mult.sh, but at these locations:
+    ./bash_stuff/mult.sh
+Score 1 out of 1 for file mult.sh
+grading filename multargs.sh, points 2
+checking entire repo for file multargs.sh
+Found file multargs.sh, but at these locations:
+    ./bash_stuff/multargs.sh
+Score 2 out of 2 for file multargs.sh
+grading filename timesleep.sh, points 2
+checking entire repo for file timesleep.sh
+Found file timesleep.sh, but at these locations:
+    ./bash_stuff/timesleep.sh
+Score 2 out of 2 for file timesleep.sh
+grading filename killsleep.sh, points 2
+checking entire repo for file killsleep.sh
+Found file killsleep.sh, but at these locations:
+    ./bash_stuff/killsleep.sh
+Score 2 out of 2 for file killsleep.sh
+grading filename stringtest.sh, points 2
+checking entire repo for file stringtest.sh
+Found file stringtest.sh, but at these locations:
+    ./bash_stuff/stringtest.sh
+Score 2 out of 2 for file stringtest.sh
+grading filename read_and_add.sh, points 3
+checking entire repo for file read_and_add.sh
+Found file read_and_add.sh, but at these locations:
+    ./bash_stuff/read_and_add.sh
+Score 2 out of 3 for file read_and_add.sh
+grading filename countfiles.sh, points 2
+checking entire repo for file countfiles.sh
+Found file countfiles.sh, but at these locations:
+    ./bash_stuff/countfiles.sh
+Score 1.5 out of 2 for file countfiles.sh
+grading filename countthes.sh, points 2
+checking entire repo for file countthes.sh
+Found file countthes.sh, but at these locations:
+    ./bash_stuff/countthes.sh
+Score 1.5 out of 2 for file countthes.sh
+grading filename nested_subshells.sh, points 2
+checking entire repo for file nested_subshells.sh
+Found file nested_subshells.sh, but at these locations:
+    ./bash_stuff/nested_subshells.sh
+Score 2 out of 2 for file nested_subshells.sh
+grading filename arraysub.sh, points 1
+checking entire repo for file arraysub.sh
+Found file arraysub.sh, but at these locations:
+    ./bash_stuff/arraysub.sh
+Score 1 out of 1 for file arraysub.sh
+grading filename string_stuff.sh, points 2
+checking entire repo for file string_stuff.sh
+Found file string_stuff.sh, but at these locations:
+    ./bash_stuff/string_stuff.sh
+Score 2 out of 2 for file string_stuff.sh
+grading filename stringcheck.sh, points 2
+checking entire repo for file stringcheck.sh
+Found file stringcheck.sh, but at these locations:
+    ./bash_stuff/stringcheck.sh
+Score 2 out of 2 for file stringcheck.sh
+grading filename checkpaths.sh, points 2
+checking entire repo for file checkpaths.sh
+Found file checkpaths.sh, but at these locations:
+    ./bash_stuff/checkpaths.sh
+Score 1.5 out of 2 for file checkpaths.sh
+grading filename function_test.sh, points 2
+checking entire repo for file function_test.sh
+Found file function_test.sh, but at these locations:
+    ./bash_stuff/function_test.sh
+Score 2 out of 2 for file function_test.sh
+grading filename mean_grades.sh, points 4
+checking entire repo for file mean_grades.sh
+Found file mean_grades.sh, but at these locations:
+    ./bash_stuff/mean_grades.sh
+Score 3.5 out of 4 for file mean_grades.sh
+grading filename sum_unknown_numbers.sh, points 3
+checking entire repo for file sum_unknown_numbers.sh
+Found file sum_unknown_numbers.sh, but at these locations:
+    ./bash_stuff/sum_unknown_numbers.sh
+Score 2 out of 3 for file sum_unknown_numbers.sh
+score is 33.0 out of 38
